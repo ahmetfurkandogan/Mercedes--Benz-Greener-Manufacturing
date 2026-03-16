@@ -8,8 +8,8 @@ from sklearn.feature_selection import VarianceThreshold
 from sklearn.metrics import r2_score
 
 # Loadind train and test data
-train_df = pd.read_csv("/Users/a.furkan/Desktop/MercedesBenz-Project/train.csv")
-test_df = pd.read_csv("/Users/a.furkan/Desktop/MercedesBenz-Project/test.csv")
+train_df = pd.read_csv("train.csv")
+test_df = pd.read_csv("test.csv")
 
 # Separate y and x. 
 # y ---> target
